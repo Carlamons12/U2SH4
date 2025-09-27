@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: white;
+  background: #007bff;
+  padding: 20px;
+  border-radius: 15px 15px 0 0;
+}
+
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 15px 0;
+}
+
+.botones button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botones button:hover {
+  background: #218838;
+}
+
+iframe {
+  width: 90%;
+  min-height: 80vh;
+  border: none;
+  margin: 20px auto;
+  display: block;
+  border-radius: 10px;
+  background: white;
+}
+
+footer {
+  margin-top: 20px;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border-radius: 0 0 15px 15px;
+}
+        
+        

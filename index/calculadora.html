@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<link rel="stylesheet" href="../estilos/calculadora.css">
+</head>
+<body>
+
+<div class="calculadora">
+    <h2>Calculadora</h2>
+    <input type="text" id="pantalla" readonly>
+    <div class="botones">
+        <button class="number" onclick="agregarNumero('7')">7</button>
+        <button class="number" onclick="agregarNumero('8')">8</button>
+        <button class="number" onclick="agregarNumero('9')">9</button>
+        <button class="operator" onclick="agregarNumero('/')">÷</button>
+
+        <button class="number" onclick="agregarNumero('4')">4</button>
+        <button class="number" onclick="agregarNumero('5')">5</button>
+        <button class="number" onclick="agregarNumero('6')">6</button>
+        <button class="operator" onclick="agregarNumero('*')">×</button>
+
+        <button class="number" onclick="agregarNumero('1')">1</button>
+        <button class="number" onclick="agregarNumero('2')">2</button>
+        <button class="number" onclick="agregarNumero('3')">3</button>
+        <button class="operator" onclick="agregarNumero('-')">-</button>
+
+        <button class="number" onclick="agregarNumero('0')">0</button>
+        <button class="clear" onclick="borrar()">C</button>
+        <button class="equal" onclick="calcular()">=</button>
+        <button class="operator" onclick="agregarNumero('+')">+</button>
+    </div>
+</div>
+
+<script src="../script/calculadorascripts.js"></script>
+</body>
+</html>
+

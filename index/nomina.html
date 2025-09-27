@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora</title>
+<link rel="stylesheet" href="../estilos/nomina.css">
+</head>
+<body>
+
+<div class="container">
+    <p>Registro de nómina</p>
+
+    <p>ID Empleado: </p>
+    <input type="text" name="IdEmpleado" id="IdEmpleado" placeholder="Ingresa tu ID">
+    <br>
+
+    <p>Nombre: </p>
+    <input type="text" name="nombre" id="nombre" placeholder="Ingresa tu nombre">
+    <br>
+
+    <p>Horas trabajadas(semana): </p>
+    <input type="text" name="horasTrabajadas" id="horasTrabajadas" placeholder="Ingresa tus horas trabajadas">
+    <br>
+
+    <p>Costo por hora: </p>
+    <input type="text" name="costoHora" id="costoHora" placeholder="Ingresa el costo por hora">
+    <br>
+
+    <p>Horas normales: </p>
+    <input type="text" name="horasNormales" id="horasNormales" placeholder="40" readonly>
+    <br>
+
+    <p>Horas extras: </p>
+    <input type="text" name="horasExtras" id="horasExtras" readonly>
+    <br>
+
+    <p>Subtotal: </p>
+    <input type="text" name="subtotal" id="subtotal" readonly>
+    <br>
+
+    <p>ISTP(10%): </p>
+    <input type="text" name="ISTP" id="istp" readonly>
+    <br>
+
+    <p>Monto a pagar: </p>
+    <input type="text" name="monto" id="monto" readonly>
+    <br>
+
+    <div class="botones">
+        <button class="Calcular" onclick="calcularNomina()">Calcular</button>
+        <button class="Borrar" onclick="limpiar()">Borrar</button>
+    </div>
+</div>
+
+<script>
+
+function capitalizarNombre(nombre) {
+  return nombre
+    .toLowerCase()
+    .split(" ")
+    .map(p => p.charAt(0).toUpperCase() + p.slice(1))
+    .join(" ");
+}
+
+
+document.getElementById("IdEmpleado").addEventListener("input", function() {
+  let valor = this.value.trim();
+
+  if (valor.length > 0) {
+   
+    let primera = valor.charAt(0).toUpperCase();
+
+    
+    let resto = valor.slice(1).replace(/[^0-9]/g, "");
+
+    this.value = primera + resto;
+  }
+});
+
+
+document.getElementById("nombre").addEventListener("input", function() {
+  this.value = capitalizarNombre(this.value);
+});
+</script>
+
+<script src="../script/nominascript.js"></script>
+</body>
+</html>
